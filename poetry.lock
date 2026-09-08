@@ -2,19 +2,22 @@
 
 [[package]]
 name = "affine"
-version = "2.4.0"
+version = "3.0.0"
 description = "Matrices describing affine transformation of the plane"
 optional = false
-python-versions = ">=3.7"
+python-versions = ">=3.9"
 groups = ["main"]
 files = [
-    {file = "affine-2.4.0-py3-none-any.whl", hash = "sha256:8a3df80e2b2378aef598a83c1392efd47967afec4242021a0b06b4c7cbc61a92"},
-    {file = "affine-2.4.0.tar.gz", hash = "sha256:a24d818d6a836c131976d22f8c27b8d3ca32d0af64c1d8d29deb7bafa4da1eea"},
+    {file = "affine-3.0.0-py3-none-any.whl", hash = "sha256:d1b15ed1877a4649a623468a97af6b2182889dc748d7f96d59d504e5c83c00bf"},
+    {file = "affine-3.0.0.tar.gz", hash = "sha256:573514d5c37e98401a0ec34139c2b725d9f9ae4d074662f4b62a47d6a2ba9f06"},
 ]
 
+[package.dependencies]
+attrs = "*"
+
 [package.extras]
-dev = ["coveralls", "flake8", "pydocstyle"]
-test = ["pytest (>=4.6)", "pytest-cov"]
+dev = ["coveralls (>=3.0)"]
+test = ["numpy (>=1.20)", "pytest (>=6.0)", "pytest-cov"]
 
 [[package]]
 name = "attrs"
@@ -1549,4 +1552,4 @@ dev = ["black (>=19.3b0) ; python_version >= \"3.6\"", "pytest (>=4.6.2)"]
 [metadata]
 lock-version = "2.1"
 python-versions = "^3.14"
-content-hash = "f2341d6b827239844eac675e6b42508967a07f09f54661fbe2608475b81bfb7f"
+content-hash = "c5074d694e720f055455b9cb0200ec6cd58418df22215627fab68e338deb4f51"
